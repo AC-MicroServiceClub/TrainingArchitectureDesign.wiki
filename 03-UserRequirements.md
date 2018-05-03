@@ -9,5 +9,6 @@
 * 多终端展示， PC, 手机，展示屏, pad, 电视
 
 # 2 user story
+<Story 1>
 # 3 use cases
 # 4 business flow
