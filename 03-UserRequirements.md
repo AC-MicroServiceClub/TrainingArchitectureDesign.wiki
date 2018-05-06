@@ -57,8 +57,9 @@
 
 
 # 4 画出整体的业务流程
-
-> **学生** 
+**老师** 
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%80%81%E5%B8%88%E4%B8%9A%E5%8A%A1Flow.JPG>)
+**学生** 
 * 报名 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E6%8A%A5%E5%90%8D.png)
 * 课前准备 ---------------
