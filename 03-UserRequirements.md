@@ -84,6 +84,8 @@
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%AF%BE%E5%89%8D%E5%87%86%E5%A4%87.png)
 
 # 5 根据业务流程分解业务用例
+> **学生**
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E7%94%9F%E7%94%A8%E4%BE%8B.png)
 # 6 根据每个业务用例画出系统流程 - 省略这步， 讨论得出
 # 7 根据系统流程分解出系统用例
 # 8 根据系统用例引入经验的组件， 画出该用例的系统序列图
