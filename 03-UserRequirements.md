@@ -72,6 +72,14 @@
 * 看回放 --------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%9B%9E%E6%94%BE.jpg)
 
+> **管理员** 
+* 发布培训计划 ---------------
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92.png)
+* 发布培训计划 ---------------
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E9%82%80%E8%AF%B7.png)
+* 发布培训计划 ---------------
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%AF%BE%E5%89%8D%E5%87%86%E5%A4%87.png)
+
 # 5 根据业务流程分解业务用例
 # 6 根据每个业务用例画出系统流程 - 省略这步， 讨论得出
 # 7 根据系统流程分解出系统用例
