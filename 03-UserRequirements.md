@@ -76,6 +76,8 @@
 > **管理员** 
 * 发布培训计划 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92.png)
+* 课程信息管理，报名管理，课程反馈管理，考勤管理
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%AE%A1%E7%90%86%E5%91%98%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
 * 发布邀请 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E9%82%80%E8%AF%B7.png)
 * 课前准备 ---------------
