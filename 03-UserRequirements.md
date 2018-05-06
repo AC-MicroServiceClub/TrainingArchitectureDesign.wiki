@@ -61,11 +61,11 @@
 > **学生** 
 ***
 
-* 上课
+* 上课 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E4%B8%8A%E8%AF%BE.jpg)
-* 反馈 
+* 反馈 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%8F%8D%E9%A6%88.jpg)
-* 看回放
+* 看回放 --------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%9B%9E%E6%94%BE.jpg)
 
 # 5 根据业务流程分解业务用例
