@@ -88,6 +88,8 @@
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E7%94%9F%E7%94%A8%E4%BE%8B.png)
 * 管理员
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%AE%A1%E7%90%86%E5%91%98%E7%94%A8%E4%BE%8B.png)
+* 系统
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%80%81%E5%B8%88business%20Flow.JPG）
 # 6 根据每个业务用例画出系统流程 - 省略这步， 讨论得出
 # 7 根据系统流程分解出系统用例
 # 8 根据系统用例引入经验的组件， 画出该用例的系统序列图
