@@ -59,8 +59,6 @@
 # 4 画出整体的业务流程
 
 > **学生** 
-***
-
 * 上课 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E4%B8%8A%E8%AF%BE.jpg)
 * 反馈 ---------------
