@@ -95,5 +95,6 @@
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E6%95%99%E5%B8%88UC.png)
 > **系统**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/system%E7%94%A8%E4%BE%8B.JPG)
+> **状态图**
 
 # 8 根据系统用例引入经验的组件， 画出该用例的系统序列图
