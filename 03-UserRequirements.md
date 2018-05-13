@@ -74,7 +74,7 @@
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%9B%9E%E6%94%BE.jpg)
 
 > **管理员** 
-* 发布培训计划 ---------------(notes：1.导入失败需要给管理员提醒 2.同步导入还是异步导入待讨论)
+* 发布培训计划 -------(notes：1.导入失败需要给管理员提醒 2.同步导入还是异步导入待讨论)
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92.png)
 
 * 课程信息管理，报名管理，课程反馈管理，考勤管理
