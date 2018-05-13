@@ -98,4 +98,5 @@
 > **状态图**
 
 # 8 根据系统用例引入经验的组件， 画出该用例的系统序列图
+> **上课时序图**
 ![上课时序图](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E4%B8%8A%E8%AF%BE%E6%97%B6%E5%BA%8F%E5%9B%BE.jpg)
