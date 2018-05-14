@@ -89,7 +89,7 @@
 # 7 根据系统流程分解出系统用例
 > **学生**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E7%94%9F%E7%94%A8%E4%BE%8B.png)
-> **管理员**
+> **管理员**（注：报名成功的学员确认并发送calendar邮件，报名未成功的发送邮件提醒）
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%AE%A1%E7%90%86%E5%91%98%E7%94%A8%E4%BE%8B.png)
 > **教师**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E6%95%99%E5%B8%88UC.png)
