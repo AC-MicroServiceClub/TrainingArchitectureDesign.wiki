@@ -7,28 +7,28 @@
 **老师** 
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%80%81%E5%B8%88business%20Flow.JPG)
 **学生** 
-> **报名 ---------------
+> **报名**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E6%8A%A5%E5%90%8D.png)
-> **课前准备 ---------------
+> **课前准备**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E8%AF%BE%E5%89%8D%E5%87%86%E5%A4%87.png)
-> **签到 ---------------
+> **签到**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E7%AD%BE%E5%88%B0.png)
-> **上课 ---------------
+> **上课**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E4%B8%8A%E8%AF%BE.jpg)
-> **反馈 ---------------
+> **反馈**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%8F%8D%E9%A6%88.jpg)
-> **看回放 --------------
+> **看回放**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E5%91%98%E5%9B%9E%E6%94%BE.jpg)
 
  **管理员** 
-> **发布培训计划 -------(notes：1.导入失败需要给管理员提醒 2.同步导入还是异步导入待讨论)
+> **发布培训计划 **(notes：1.导入失败需要给管理员提醒 2.同步导入还是异步导入待讨论)
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E5%9F%B9%E8%AE%AD%E8%AE%A1%E5%88%92.png)
 
-> **课程信息管理，报名管理，课程反馈管理，考勤管理
+> **课程信息管理，报名管理，课程反馈管理，考勤管理**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%AE%A1%E7%90%86%E5%91%98%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
-> **发布邀请 ---------------
+> **发布邀请**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%8F%91%E5%B8%83%E9%82%80%E8%AF%B7.png)
-* 课前准备 ---------------
+> **课前准备**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%AF%BE%E5%89%8D%E5%87%86%E5%A4%87.png)
 
 # 业务用例图 根据业务流程分解业务用例 --省略这步， 讨论得出
