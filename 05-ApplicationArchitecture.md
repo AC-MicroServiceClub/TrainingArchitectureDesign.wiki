@@ -51,6 +51,11 @@
 > **上传课程资料**
 ![上传课程资料](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E4%B8%8A%E4%BC%A0%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99.png)
 
+> **网页签到**
+![网页签到](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/Check-In%20Web.jpg)
+
+> **教室签到**
+![教室签到](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/Check-In%20Classroom.jpg)
 # 组件架构图
 
 # 服务架构图
