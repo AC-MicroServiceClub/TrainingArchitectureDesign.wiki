@@ -1,1 +1,1 @@
-InfroStructure架构图
+InfrastructureArchitecture
