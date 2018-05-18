@@ -99,4 +99,7 @@
 
 # 8 根据系统用例引入经验的组件， 画出该用例的系统序列图
 > **上课时序图**
-![上课时序图](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E4%B8%8A%E8%AF%BE%E6%97%B6%E5%BA%8F%E5%9B%BE.jpg)
+![上课时序图](https://github.com/AC-
+MicroServiceClub/TrainingArchitectureDesign/blob/master/%E4%B8%8A%E8%AF%BE%E6%97%B6%E5%BA%8F%E5%9B%BE.jpg)
+> **上传课程资料**
+![上传课程资料](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E4%B8%8A%E4%BC%A0%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99.png）
