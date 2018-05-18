@@ -3,8 +3,7 @@
 
 
 # 业务流程图 --- 画出整体的业务流程
---- 根据业务流程分解业务用例 --省略这步， 讨论得出
---- 根据每个业务用例画出系统流程 - 省略这步， 讨论得出
+
 **老师** 
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%80%81%E5%B8%88business%20Flow.JPG)
 **学生** 
@@ -32,10 +31,9 @@
 * 课前准备 ---------------
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E8%AF%BE%E5%89%8D%E5%87%86%E5%A4%87.png)
 
-
-
-
-# 用例图-  根据系统流程分解出系统用例
+# 业务用例图 根据业务流程分解业务用例 --省略这步， 讨论得出
+# 系统流程图 根据每个业务用例画出系统流程 - 省略这步， 讨论得出
+# 系统用例图-  根据系统流程分解出系统用例
 > **学生**
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E5%AD%A6%E7%94%9F%E7%94%A8%E4%BE%8B.png)
 > **管理员**（注：报名成功的学员确认并发送calendar邮件，报名未成功的发送邮件提醒）
