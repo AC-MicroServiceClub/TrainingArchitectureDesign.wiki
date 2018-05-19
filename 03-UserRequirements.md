@@ -57,8 +57,8 @@
 
 # 4 业务状态图
 管理员状态图
-![](TrainingArchitectureDesign / 状态图_管理员.png )
+![](TrainingArchitectureDesign / 状态图_管理员.png)
 老师状态图
-![](TrainingArchitectureDesign / 状态图_老师.png )
+![](TrainingArchitectureDesign / 状态图_老师.png)
 学员状态图
-![](TrainingArchitectureDesign / 状态图_学员.png )
+![](TrainingArchitectureDesign / 状态图_学员.png)
