@@ -58,5 +58,5 @@
 # 4 业务状态图
 管理员状态图
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E7%AE%A1%E7%90%86%E5%91%98.png)
-https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E8%80%81%E5%B8%88.png
-https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E5%AD%A6%E5%91%98.png
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E8%80%81%E5%B8%88.png)
+![![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E5%AD%A6%E5%91%98.png)
