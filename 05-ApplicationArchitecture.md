@@ -79,7 +79,7 @@
 
 
 # 组件架构图
-(https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/Component%20Arch.png)
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/Component%20Arch.png)
 
 # 服务架构图
 
