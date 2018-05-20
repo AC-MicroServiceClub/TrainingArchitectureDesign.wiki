@@ -74,8 +74,9 @@
 > **管理员发给老师邀请** 
 ![管理员发给老师邀请](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/admin-send-invitation-to-teacher.jpg)
 
-> **学生报名** 
+> **学生报名**
 ![学生报名](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/student-bao-ming.jpg)
+
 
 # 组件架构图
 
