@@ -10,6 +10,21 @@
 * 多终端展示， PC, 手机，展示屏, pad, 电视, 微信
 
 # 2 user story
+
+### Story Core
+1. 管理员导入年度计划
+2. 管理官更新培训信息
+3. 管理员给老师发邀请
+4. 管理员给学员发邀请
+5. 学员报名
+6. 管理员给学员发提醒
+7. 学员上课
+8. 老师上课
+9. 学员反馈
+
+
+
+
 ### Story 1-管理员课程计划发布
 1. 管理人员批量上传年度培训计划，包括培训的季度、月份、IG、城市、提交人、培训类型、培训名称、目标学员、老师信息、培训费用等。(选择性显示指定的课程信息)
 2. 管理人员实时更新课程计划的具体信息。
@@ -56,7 +71,9 @@
 * 学生:  我的课程， 自主选课， 报名， 课前准备， 签到， 上课， 反馈， 看回放
 
 # 4 业务状态图
+
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E7%AE%A1%E7%90%86%E5%91%98.png)
 
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E8%80%81%E5%B8%88.png)
+
 ![![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE_%E5%AD%A6%E5%91%98.png)
