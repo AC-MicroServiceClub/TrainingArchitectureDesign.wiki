@@ -116,7 +116,7 @@ Then buy yourself a coffee and waiting for the administrator review and merge yo
 ## 11. Done and repeat 03-10 if you have another task.
 
 
-#How to use git
+# How to use git
 
 + Official document : [《Git pro》](https://git-scm.com/book/en/v2)
 
