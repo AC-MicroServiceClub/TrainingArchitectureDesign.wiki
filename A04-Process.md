@@ -3,15 +3,16 @@
 ## 01. Fork the repository.
 
 Click the 'fork' button.
-[fork](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/01-fork.png)
+
+![fork](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/01-fork.png)
 
 Then you will find that you have a personal forked project
 
-[personal-forked](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/02-person-forked.png)
+![personal-forked](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/02-person-forked.png)
 
 ## 02. Clone your project to local
 
-[clone](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/03-clone.png)
+![clone](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/03-clone.png)
 
 ```bash
 $ git clone https://github.com/luoyan35714/TrainingBackend.git
@@ -95,18 +96,21 @@ To https://github.com/luoyan35714/TrainingBackend.git
 ## 09. Create a pull request to merge your branch to center repository's develop branch
 
 Create a pull request.
-[create pull request](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-create-pull-request_01.png)
+
+![create pull request](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-create-pull-request_01.png)
 
 Select the branch which you want to merge at the right side, the branch which you want to merge into at the left side.
-[pull request](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-pull-request_02.png)
+
+![pull request](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-pull-request_02.png)
 
 Add some comments on your pull request to let the reviewer know what you have done.
-[pull request comments](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-pull-request_comments_03.png)
+
+![pull request comments](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/09-pull-request_comments_03.png)
 
 ## 10. Waiting for administrator review and merge your pull request
 
 Then buy yourself a coffee and waiting for the administrator review and merge your pull request.
 
-[waiting merge](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/10-waiting_merge.png)
+![waiting merge](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/10-waiting_merge.png)
 
 ## 11. Done and repeat 03-10 if you have another task.
