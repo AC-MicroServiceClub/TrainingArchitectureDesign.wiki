@@ -114,3 +114,13 @@ Then buy yourself a coffee and waiting for the administrator review and merge yo
 ![waiting merge](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/04-process/10-waiting_merge.png)
 
 ## 11. Done and repeat 03-10 if you have another task.
+
+
+#How to use git
+
++ Official document : [《Git pro》](https://git-scm.com/book/en/v2)
+
++ Online tutorial : [Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+
++ Video Tutorial : (链接: [https://pan.baidu.com/s/16fTDLXgo_B6wg7p5kR5vrQ](https://pan.baidu.com/s/16fTDLXgo_B6wg7p5kR5vrQ) 密码: c14y)
+
