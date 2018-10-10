@@ -82,9 +82,7 @@
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/Component%20Arch.png)
 
 # 系统状态图
-![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE1.PNG)
-
-![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE2.PNG)
+![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/statediagram.png)
 
 ![](https://github.com/AC-MicroServiceClub/TrainingArchitectureDesign/blob/master/%E7%8A%B6%E6%80%81%E5%9B%BE3.PNG)
 
